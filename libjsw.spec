@@ -5,7 +5,7 @@
 Summary:	Joystick Wrapper library
 Name:		libjsw
 Version:	1.5.8
-Release:	8
+Release:	9
 License:	GPLv2+
 Group:		System/Kernel and hardware
 Url:		https://wolfsinger.com/~wolfpack/packages/
@@ -62,9 +62,9 @@ input error correction.
 
 %prep
 %setup -q
-%patch0 -p1
-%patch1 -p1
-%patch2 -p1
+%patch 0 -p1
+%patch 1 -p1
+%patch 2 -p1
 perl -pi -e 's|#include <jsw.h>|#include "../include/jsw.h"|' js*/*.{c,h}
 
 %build
